@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alden: your day, one line at a time</title>
+<meta name="description" content="Alden is a daily log and to-do app for Android. Write a line, and it becomes a log or a to-do. No account, no ads.">
+<meta property="og:title" content="Alden">
+<meta property="og:description" content="Your day, one line at a time.">
+<meta property="og:image" content="https://quickcardboard.com/alden-app/img/share.png">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<style>
+@font-face{font-family:Gabarito;src:url(Gabarito.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{--bg:#f6f6f1;--ink:#1d2a28;--soft:#4c5a57;--line:#dcded6;--card:#fffdf8;--link:#2f6455;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#161b1a;--ink:#eef1ec;--soft:#b3bdb9;--line:#343c3a;--card:#1f2624;--link:#8fd8bb;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:Gabarito,"Trebuchet MS",sans-serif;line-height:1.1;margin:0;text-wrap:balance}p{margin:0}a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:6px}footer{padding:32px 24px 48px;font-size:16px;color:var(--soft)}footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+
+.hero{background:#8fd8bb;color:#1d2a28;overflow:hidden;border-bottom:7px solid #1d2a28}
+.hero div{max-width:1040px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1fr minmax(190px,340px);align-items:end;gap:24px}
+.hero section{padding:88px 0 96px}.hero h1{font-size:clamp(68px,14vw,136px);font-weight:800;letter-spacing:-.02em;line-height:.95}
+.hero p{font-family:Gabarito,sans-serif;font-size:clamp(24px,4vw,36px);font-weight:500;line-height:1.2;margin-top:18px}.hero .soon{font:600 17px/1.4 system-ui,sans-serif;margin-top:28px}
+.hero svg{display:block;width:100%;height:auto;aspect-ratio:340/335;margin-bottom:-4px}
+main{max-width:1040px;margin:0 auto;padding:0 24px}
+.row{display:grid;grid-template-columns:1fr 300px;gap:32px 72px;align-items:center;padding:80px 0;border-bottom:1px solid var(--line)}
+.row.flip{grid-template-columns:300px 1fr}.row.flip img{order:-1}.row img{width:100%;height:auto;display:block;border-radius:30px;border:6px solid #1d2a28}
+@media (prefers-color-scheme:dark){.row img{border-color:#55625e}}
+h2{font-size:clamp(32px,5vw,46px);font-weight:700}.row p{max-width:34em;color:var(--soft);margin-top:16px}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:36px 48px;padding:72px 0}.more h3{font-size:24px;font-weight:700}.more p{margin-top:8px;color:var(--soft)}
+.own{background:#ffc24b;color:#1d2a28;border-radius:30px;padding:48px 40px 0;display:grid;grid-template-columns:1fr 230px;gap:24px 40px;overflow:hidden}.own p{margin:16px 0;max-width:34em}.own a{color:#1d2a28;font-weight:600}.own div{padding-bottom:48px}.own svg{align-self:end;display:block;width:100%}
+@media (max-width:720px){.hero div{grid-template-columns:1fr}.hero section{padding:56px 0 0}.hero svg{width:230px;justify-self:end}.row,.row.flip{grid-template-columns:1fr;padding:56px 0}.row.flip img{order:0}.row img{max-width:280px}.own{grid-template-columns:1fr;padding:36px 26px 0}.own div{padding:0}.own svg{width:180px;justify-self:center}}
+</style>
+</head>
+<body>
+<header class="hero"><div>
+  <section><h1>Alden</h1><p>Your day, one line at a time.</p><p class="soon">For Android. Coming to Google Play.</p></section>
+  <svg viewBox="0 0 340 335" class="" aria-hidden="true"><g transform="translate(160 333) scale(3.15)"><path d="M-36 -3C-42 -40 -28 -46 -28 -60V-97L-13 -83H13L28 -97V-60C28 -46 42 -40 36 -3Z" fill="#1d2a28" stroke="#1d2a28" stroke-width="7" stroke-linejoin="round"/><g class="al-blink"><circle cx="-13.5" cy="-59.0" r="9.4" fill="#fffaf0"/><circle cx="-12.2" cy="-59.0" r="7.0" fill="#1d2a28"/><circle cx="-9.8" cy="-61.4" r="2.4" fill="#fffaf0"/><circle cx="13.5" cy="-59.0" r="9.4" fill="#fffaf0"/><circle cx="14.8" cy="-59.0" r="7.0" fill="#1d2a28"/><circle cx="17.2" cy="-61.4" r="2.4" fill="#fffaf0"/></g><path d="M-9 -3v-8M9 -3v-8" fill="none" stroke="#fffaf0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+</div></header>
+<main>
+  <section class="row">
+    <div><h2>Write it down. Alden sorts it.</h2><p>“Slept really well” becomes a log of your day. “Dentist Friday 3pm” becomes a to-do with its day, time and reminder. If Alden reads something wrong, tap the word to undo it.</p></div>
+    <img src="img/when.webp" width="720" height="1280" alt="Typing Dentist Friday 3pm in Alden, with the day and time already picked" loading="lazy">
+  </section>
+  <section class="row flip">
+    <div><h2>What you did, next to what’s ahead</h2><p>One timeline holds your logs, notes, photos and to-dos. Tick something off and it becomes part of the day you did it.</p></div>
+    <img src="img/timeline.webp" width="720" height="1280" alt="The Alden timeline: two to-dos and the logs of today and yesterday" loading="lazy">
+  </section>
+  <section class="more">
+    <div><h3>Hold + to speak</h3><p>Hands full? Hold the button, talk, and check the words before you save.</p></div>
+    <div><h3>On your home screen</h3><p>Tick things off or add a line from the widget, without opening the app.</p></div>
+    <div><h3>In your calendar</h3><p>If you like, dated to-dos go to the calendar on your phone, and its events show up in Alden.</p></div>
+  </section>
+  <section class="own">
+    <div><h2>Your days stay yours</h2><p>Alden has no account, no ads and no server. Your entries are kept on your phone. You choose if a copy goes to a folder or to your own Google backup.</p><p><a href="privacy/">Read the privacy policy</a></p></div>
+    <svg viewBox="0 -12 230 180" class="" aria-hidden="true"><g transform="translate(115 128) scale(1.35)"><path d="M-36 -3C-42 -40 -28 -46 -28 -60V-97L-13 -83H13L28 -97V-60C28 -46 42 -40 36 -3Z" fill="#1d2a28" stroke="#1d2a28" stroke-width="7" stroke-linejoin="round"/><g class="al-blink"><circle cx="-13.5" cy="-59.0" r="9.4" fill="#fffaf0"/><circle cx="-12.2" cy="-59.0" r="7.0" fill="#1d2a28"/><circle cx="-9.8" cy="-61.4" r="2.4" fill="#fffaf0"/><circle cx="13.5" cy="-59.0" r="9.4" fill="#fffaf0"/><circle cx="14.8" cy="-59.0" r="7.0" fill="#1d2a28"/><circle cx="17.2" cy="-61.4" r="2.4" fill="#fffaf0"/></g><path d="M-9 -3v-8M9 -3v-8" fill="none" stroke="#fffaf0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M20 98H210V172H20Z" fill="#fffaf0" stroke="#1d2a28" stroke-width="5" stroke-linejoin="round"/><path d="M20 98L4 112M210 98l16 14M91 96v8M139 96v8" fill="none" stroke="#1d2a28" stroke-width="5" stroke-linecap="round"/></svg>
+  </section>
+</main>
+<footer style="max-width:1040px;margin:0 auto"><nav><a href="privacy/">Privacy policy</a><a href="privacy/#contact">Contact</a><a href="/">quickcardboard</a></nav></footer>
+</body>
+</html>
